@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Cycle</title>
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Cycle">
+<meta name="theme-color" content="#000000">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAANEklEQVR4nO3dO3bkyBFAUY6OFjHGuLP/BcmVoWXIqD4cNgmg8MlPZMS9bjvVVch4mQDJ+vgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABjnj9kvAEb733//s/dPf/7198hXAnP9a/YLAGAOJwByOtjm3+NwQD4CwMKaT/l7tIFFCQBrCDLrz1MF4hMAglpu4h/TAwISAAJJNvT3iAFBCACTFRn6e8SAiQSACcYM/b3ZeuP3AOa+YOhEABgnyI9mNv9FsCD/L7hKAOir4XBsNRYH/CZwwP81/CQAdNFkAnaafeP/FETkd4PKBIDGngy7MTNu+t8Civ8WUYQA0MbtoTZ+ok0PwFcLvW/kIwA8dW+ETZxfoQLwabm3kQQEgJtuDKwg0ypmAL5a971lLQLAZVfHU7TZFD8An1Z/qwlOALjg0jwKO4wWCsCnHO880QgA7yXbh64YgJdkHwTTCQBHUm481w3Ap5SfC+MJANsSj5gEAXhJ/BkxhgDw3fmxsuhMSROAT+k/MjrxpfD85uQo+fOvv42SOM5/HMX/+DbfOAHwy/nR3/uV9JbvBPBVnc+R5wSAciMjdwBeqn2m3CMApdUcExUC8FLz8+U8zwDqOjMd3Otf2smPz4OBspwAKjo5+ge8kinqnAC+Kv6hs0kAajEFPqoG4MUFwFduARXydvG74ZPemY/YHaE6nABKODP6x7ySCCqfAL5yVeAEkJ91ziZHAZwAMjP6NzkBfOM6KcsJIK3jVe12P5/eXgyOAlkJQE5vp/+wV8IqNKAgt4CyMfrfcgvomEuoDieAVCxdnnMU
